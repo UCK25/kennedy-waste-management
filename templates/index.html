@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sistema Inteligente de Residuos</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <link rel="stylesheet" href="/static/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+</head>
+
+<body>
+
+  <div id="map"></div>
+
+<aside id="panel">
+  <header class="panel-header">
+    <div class="logo">♻️</div>
+    <div>
+      <h1>Sistema Inteligente de Residuos</h1>
+      <div class="subtitle">Monitoreo y priorización en tiempo real</div>
+      <div id="last-updated" class="subtitle">Última actualización: —</div>
+    </div>
+  </header>
+
+  <div class="controls">
+    <button class="btn btn-primary" onclick="simulateGrowth()">Simular crecimiento</button>
+    <button class="btn" onclick="generateRoute()">Generar prioridad</button>
+    <button class="btn" id="exec-collect-btn" onclick="executeCollection()" disabled>Ejecutar recolección</button>
+    <button class="btn" onclick="filterCritical()">Mostrar críticos</button>
+    <button class="btn" onclick="showAll()">Mostrar todos</button>
+    <button class="btn btn-muted" onclick="resetData()">Reiniciar</button>
+  </div>
+
+  <section class="stats-wrap">
+    <h3>Estadísticas</h3>
+    <div id="stats" class="stats"></div>
+  </section>
+
+  <section class="route-wrap">
+    <h3>Ruta sugerida</h3>
+    <div id="route-list" class="list"></div>
+  </section>
+
+  <section class="list-wrap">
+    <h3>Puntos</h3>
+    <div id="list" class="list"></div>
+  </section>
+
+  <footer class="panel-footer">
+    <small>Auto-refresh: cada 5s • Interfaz lista para sensores</small>
+  </footer>
+</aside>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="/static/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Corabastos Entrada",
+    "lat": 4.648,
+    "lng": -74.152,
+    "fill": 30,
+    "type": "container"
+  },
+  {
+    "id": 2,
+    "name": "Patio Bonito",
+    "lat": 4.642,
+    "lng": -74.148,
+    "fill": 82,
+    "type": "informal"
+  },
+  {
+    "id": 3,
+    "name": "Maria Paz",
+    "lat": 4.644,
+    "lng": -74.15,
+    "fill": 55,
+    "type": "container"
+  },
+  {
+    "id": 4,
+    "name": "San José",
+    "lat": 4.646,
+    "lng": -74.149,
+    "fill": 20,
+    "type": "container"
+  },
+  {
+    "id": 5,
+    "name": "Bulevar 5",
+    "lat": 4.647,
+    "lng": -74.151,
+    "fill": 72,
+    "type": "informal"
+  },
+  {
+    "id": 6,
+    "name": "Centro 1",
+    "lat": 4.643,
+    "lng": -74.147,
+    "fill": 65,
+    "type": "container"
+  },
+  {
+    "id": 7,
+    "name": "Parque Norte",
+    "lat": 4.649,
+    "lng": -74.153,
+    "fill": 45,
+    "type": "informal"
+  },
+  {
+    "id": 8,
+    "name": "Estación X",
+    "lat": 4.645,
+    "lng": -74.146,
+    "fill": 88,
+    "type": "container"
+  }
+]
